@@ -1,0 +1,56 @@
+{
+  "tasks": [
+    {
+      "id": "EL_Fc1RAbng",
+      "text": "walk dog",
+      "completed": false
+    },
+    {
+      "id": "ZjzUVELkivs",
+      "text": "Buy shoes",
+      "completed": false
+    }
+  ],
+  "notes": [
+    {
+      "id": "KiY4DzKa9KQ",
+      "text": "First practice the props and then we revise all the concept once agian"
+    }
+  ],
+  "habits": [
+    {
+      "id": "MH-WSNo9zX8",
+      "name": "no phone",
+      "streak": 13
+    }
+  ],
+  "expenses": [
+    {
+      "id": "6-uUEchSZH0",
+      "description": "grocery",
+      "amount": 1232
+    },
+    {
+      "id": "j_QhkpS5i0I",
+      "description": "laptop cable",
+      "amount": 299
+    }
+  ],
+  "goals": [
+    {
+      "id": "95sjaFG-n4s",
+      "title": "Reduce Weight by this month end",
+      "targetValue": 50,
+      "currentValue": 0
+    }
+  ],
+  "planner": [
+    {
+      "id": "n93aCpd_u68",
+      "time": "6:30 AM",
+      "activity": "yoga"
+    }
+  ],
+  "aiassistant": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
